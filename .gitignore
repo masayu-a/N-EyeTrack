@@ -1,0 +1,3 @@
+# Keep the local dataset out of Git. Distribute the verified ZIP via Releases.
+/data/
+/N-EyeTrack_standoff_v*.zip

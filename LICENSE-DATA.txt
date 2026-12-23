@@ -1,0 +1,16 @@
+N-EyeTrack — Data License
+
+クレジット / Attribution:
+National Institute for Japanese Language and Linguistics (NINJAL),
+Masayuki Asahara, Mao Mukai, and Masataka Yano
+
+N-EyeTrackの公開用視線計測データは、クリエイティブ・コモンズ
+表示 4.0 国際（CC BY 4.0）ライセンスで提供します。
+このライセンスは、実験刺激に用いた新聞記事の原文には適用されません。
+
+The eye-tracking data released as N-EyeTrack are licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+This license does not apply to the original newspaper articles
+used as reading stimuli.
+
+https://creativecommons.org/licenses/by/4.0/
