@@ -1,4 +1,5 @@
 # N-EyeTrack
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25734801.svg)](https://doi.org/10.5281/zenodo.25734801)
 
 N-EyeTrack は、日本語の新聞記事を読む際の視線計測データです。公開版は新聞記事の原文を含まないスタンドオフ形式で配布します。
 
@@ -75,6 +76,8 @@ The frequency-related short- and long-unit fields are based on BCCWJ frequency l
 
 ## 引用 / Citation
 
-Masayuki Asahara, Mao Mukai, and Masataka Yano (2026). *N-EyeTrack* (Version 1.0.0) [Data set]. National Institute for Japanese Language and Linguistics. https://github.com/masayu-a/N-EyeTrack
+N-EyeTrackを利用した研究では、以下のデータセットを引用してください。
 
-利用したバージョンを明記してください。 / Please specify the version used.
+Please cite the following dataset when using N-EyeTrack in your research.
+
+Asahara, M., Mukai, M., & Yano, M. (2026). *N-EyeTrack: Eye-Tracking Data for Japanese Newspaper Reading* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25734801
