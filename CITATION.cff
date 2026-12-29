@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the version you used."
+title: "N-EyeTrack"
+type: dataset
+authors:
+  - family-names: Asahara
+    given-names: Masayuki
+  - family-names: Mukai
+    given-names: Mao
+  - family-names: Yano
+    given-names: Masataka
+version: 1.0.0
+repository-code: "https://github.com/masayu-a/N-EyeTrack"
+url: "https://github.com/masayu-a/N-EyeTrack"
+license: CC-BY-4.0

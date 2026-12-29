@@ -14,3 +14,19 @@ This license does not apply to the original newspaper articles
 used as reading stimuli.
 
 https://creativecommons.org/licenses/by/4.0/
+
+関連言語資源 / Related language resources:
+頻度関連情報の出典は、国立国語研究所『現代日本語書き言葉均衡
+コーパス』（BCCWJ）語彙表です。分類情報には『分類語彙表』の
+情報を利用しています。それぞれの元資料には固有の利用条件があります。
+本ライセンスは、第三者が権利を有する元資料に関する権利を付与しません。
+
+Frequency-related information is based on the BCCWJ frequency lists,
+and semantic classification information draws on the Word List by
+Semantic Principles (WLSP). These source resources have their own
+terms of use. This license does not grant rights in third-party
+source materials.
+
+https://clrd.ninjal.ac.jp/bccwj/freq-list.html
+https://clrd.ninjal.ac.jp/bccwj/bcc-chu.html
+https://clrd.ninjal.ac.jp/goihyo.html
