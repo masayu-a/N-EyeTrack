@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite the version you used."
-title: "N-EyeTrack"
+message: "If you use this dataset, please cite it as below."
+title: "N-EyeTrack: Eye-Tracking Data for Japanese Newspaper Reading"
 type: dataset
 authors:
   - family-names: Asahara
@@ -9,7 +9,9 @@ authors:
     given-names: Mao
   - family-names: Yano
     given-names: Masataka
-version: 1.0.0
+version: "1.0.0"
+date-released: 2026-12-29
+doi: 10.5281/zenodo.25734801
+url: "https://doi.org/10.5281/zenodo.25734801"
 repository-code: "https://github.com/masayu-a/N-EyeTrack"
-url: "https://github.com/masayu-a/N-EyeTrack"
 license: CC-BY-4.0
